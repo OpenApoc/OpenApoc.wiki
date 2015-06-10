@@ -4,7 +4,7 @@ The Forms library is a hierarchical UI library used in OpenApoc. The UI can be n
 ## Controls
 ### Control
 Control is the base class of all controls and contains the common functionality.  
-[Details](Forms:Control)
+[Details](FormsControl)
 
 ### Form
 The Form class is a special top-level only Control. It is your primary start location for creating a Forms UI screen.  
